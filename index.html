@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAIZO SYSTEM - نظام محاسبي متكامل</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="logo.svg" alt="RAIZO SYSTEM" class="logo-img">
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#features">المميزات</a></li>
+                    <li><a href="#gallery">صور من النظام</a></li>
+                    <li><a href="#contact">تواصل معنا</a></li>
+                </ul>
+                <button class="login-btn">تسجيل الدخول</button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>RAIZO SYSTEM</h1>
+                <p>نظام محاسبي متكامل للشركات</p>
+                <p class="hero-description">إدارة مالية ذكية وتقارير دقيقة لنمو أعمالك</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary">جرّب الآن</button>
+                    <button class="btn-secondary">تسجيل الدخول</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-graphic">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">مميزات النظام</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                    </div>
+                    <h3>إدارة الفواتير والمبيعات</h3>
+                    <p>نظام متكامل لإدارة الفواتير والمبيعات مع تتبع دقيق للمعاملات المالية</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>تقارير مالية دقيقة</h3>
+                    <p>تقارير مالية شاملة ودقيقة تساعدك في اتخاذ القرارات الصحيحة</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-friendly"></i>
+                    </div>
+                    <h3>سهولة الاستخدام</h3>
+                    <p>واجهة مستخدم بديهية وسهلة الاستخدام لجميع مستويات الخبرة</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>دعم فني متواصل</h3>
+                    <p>فريق دعم فني متخصص متاح على مدار الساعة لمساعدتك</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">صور من النظام</h2>
+            <div class="slider-container">
+                <div class="slider">
+                    <div class="slide active">
+                        <div class="slide-content">
+                            <div class="slide-image">
+                                <i class="fas fa-desktop"></i>
+                            </div>
+                            <h3>لوحة التحكم الرئيسية</h3>
+                            <p>واجهة شاملة لمراقبة جميع العمليات المالية</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-content">
+                            <div class="slide-image">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h3>إدارة العملاء</h3>
+                            <p>نظام متطور لإدارة بيانات العملاء والموردين</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-content">
+                            <div class="slide-image">
+                                <i class="fas fa-receipt"></i>
+                            </div>
+                            <h3>نظام الفواتير</h3>
+                            <p>إنشاء وإدارة الفواتير بطريقة احترافية</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="prev-btn"><i class="fas fa-chevron-right"></i></button>
+                    <button class="next-btn"><i class="fas fa-chevron-left"></i></button>
+                </div>
+                <div class="slider-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">تواصل معنا</h2>
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="الاسم" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="البريد الإلكتروني" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="الرسالة" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">إرسال الرسالة</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>طرق التواصل</h3>
+                    <div class="contact-methods">
+                        <a href="#" class="contact-method">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>واتساب</span>
+                        </a>
+                        <a href="#" class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <span>البريد الإلكتروني</span>
+                        </a>
+                        <a href="#" class="contact-method">
+                            <i class="fab fa-telegram"></i>
+                            <span>تليجرام</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- في الهيدر -->
+                <div class="logo">
+                    <img src="logo.png" alt="RAIZO SYSTEM" class="logo-img">
+                </div>
+                
+                <!-- في الفوتر -->
+                <div class="footer-section">
+                    <img src="logo.png" alt="RAIZO SYSTEM" class="footer-logo">
+                    <p>نظام محاسبي متكامل لإدارة أعمالك بكفاءة</p>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#">تسجيل الدخول</a></li>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                        <li><a href="#contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 RAIZO SYSTEM. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
